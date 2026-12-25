@@ -1,0 +1,1021 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://kit.fontawesome.com/b3fb400917.js" crossorigin="anonymous"></script>
+    <style>
+        .portfolio {
+            background-color: #172554;
+        }
+
+        * {
+            margin: 0%;
+            padding: 0%;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        .whatsapp {
+            position: absolute;
+            top: 580px;
+            left: 1250px;
+            height: 70px;
+            width: 70px;
+            background-color: #DCF8C6;
+            border-radius: 50px;
+            position: fixed;
+            border: 1px solid black;
+            box-shadow: 0 0 20px #DCF8C6;
+        }
+
+        .whatsapp a {
+            font-size: 30px;
+            background-color: #097165;
+            border-radius: 50px;
+            padding: 10px;
+            position: fixed;
+            margin: 6px;
+            box-shadow: 0 0 15px #25D366;
+
+        }
+
+        .heading {
+            /* border: 1px solid black; */
+            padding: 20px;
+        }
+
+        .heading h1 {
+            text-align: center;
+            color: #F8FAFC;
+        }
+
+        .nav {
+            background-color: #0B0F19;
+            /* border: 1px solid black; */
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            position: sticky;
+            top: 0;
+            width: 100%;
+        }
+
+        .kj {
+            display: flex;
+            flex-direction: row;
+        }
+
+        .kj p {
+            color: #F8FAFC;
+            padding: 15px;
+            font-size: 25px;
+            margin-left: 50px;
+        }
+
+        .kj p span {
+            color: #93C5FD;
+        }
+
+        .navbar {
+            padding: 20px;
+            margin-left: 700px;
+        }
+
+        .navbar a {
+            text-decoration: none;
+            margin: 20px;
+            color: #93C5FD;
+        }
+
+        .navbar :hover {
+            color: #38BDF8;
+        }
+
+        .home {
+            padding: 10px;
+            /* border: 1px solid black; */
+        }
+
+        .home h4 {
+            color: #F8FAFC;
+        }
+
+        .home h2 {
+            color: #F8FAFC;
+        }
+
+        .home p {
+            color: #CBD5E1;
+            width: 600px;
+            font-size: 22px;
+        }
+
+        .myimage {
+            display: flex;
+            flex-direction: row;
+        }
+
+        .paregraph {
+            margin-top: 70px;
+            margin-left: 40px;
+        }
+
+        .paregraph p h2 h3 {
+            margin: 20px;
+        }
+
+        .index {
+            display: flex;
+            flex-direction: row;
+        }
+
+        .short {
+            margin-top: 20px;
+            justify-content: space-between;
+        }
+
+        .short p {
+            word-spacing: 3px;
+            font-size: 18px;
+        }
+
+        .indeximg img {
+            height: 400px;
+            width: 300px;
+            margin-left: 350px;
+            border-radius: 30PX;
+            border: 4px solid #3B82F6;
+            box-shadow: 0 0 10px #3B82F6;
+            margin-top: 70px;
+        }
+
+        .indeximg :hover {
+            border: none;
+            /* transform: scale(1.02); */
+            box-shadow: 0 0 50px #3B82F6;
+        }
+
+        .about {
+            padding: 10px;
+            /* border: 1px solid black; */
+
+        }
+
+        .about h2 {
+            color: #F8FAFC;
+            font-size: 30px;
+        }
+
+        /* .about img {
+            height: 200px;
+            width: 200px;
+        } */
+
+        .image {
+            display: flex;
+            flex-direction: row;
+        }
+
+        .abtimg {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+        }
+
+        .abtimg img {
+            height: 250px;
+            width: 400px;
+            border-radius: 20px;
+
+        }
+
+        .abtimg p {
+            color: #CBD5E1;
+            font-size: 20px;
+        }
+
+        .img1 {
+            background-color: #1E3A8A;
+            padding: 20px;
+            border-radius: 20px;
+            margin: 20px;
+        }
+
+
+        .img2 {
+            background-color: #1E3A8A;
+            padding: 20px;
+            border-radius: 20px;
+            margin: 20px;
+        }
+
+        .img3 {
+            background-color: #1E3A8A;
+            padding: 20px;
+            border-radius: 20px;
+            margin: 20px;
+        }
+
+        .img4 {
+            background-color: #1E3A8A;
+            padding: 20px;
+            border-radius: 20px;
+            margin: 20px;
+        }
+
+
+
+        .image img {
+            margin: 20px;
+            height: 200px;
+            width: 200px;
+            margin-left: 400px;
+        }
+
+        .image p {
+            margin: 20px;
+            color: #CBD5E1;
+            width: 1200px;
+            margin-left: 100px;
+            font-size: 16px;
+        }
+
+        .skill {
+            padding: 10px;
+            /* border: 1px solid black; */
+        }
+
+        .skill h2 {
+            color: #F8FAFC;
+            font-size: 30px;
+        }
+
+        .skill img {
+            height: 180px;
+            width: 350px;
+            padding: 15px;
+            border-radius: 30px;
+        }
+
+        .cards1 {
+            display: flex;
+            flex-direction: row;
+            margin-left: 250px;
+            width: 800px;
+        }
+
+        .cards1 h3 {
+            color: #F8FAFC;
+        }
+
+        .cards1 p {
+            color: #CBD5E1;
+        }
+
+        .cards2 {
+            display: flex;
+            flex-direction: row;
+            margin-left: 40px;
+        }
+
+        .cards2 h3 {
+            color: #F8FAFC;
+        }
+
+        .cards2 p {
+            color: #CBD5E1;
+        }
+
+        .card-1 {
+            background-color: #1E3A8A;
+            height: 300px;
+            margin: 10px;
+            padding: 20px;
+            border-radius: 25px;
+        }
+
+        .card-2 {
+            background-color: #1E3A8A;
+            height: 300px;
+            margin: 10px;
+            padding: 20px;
+            border-radius: 25px;
+        }
+
+        .card-3 {
+            background-color: #1E3A8A;
+            width: 400px;
+            height: 300px;
+            margin: 10px;
+            padding: 20px;
+            border-radius: 25px;
+        }
+
+        .card-4 {
+            background-color: #1E3A8A;
+            width: 400px;
+            height: 300px;
+            margin: 10px;
+            padding: 20px;
+            border-radius: 25px;
+        }
+
+        .card-5 {
+            background-color: #1E3A8A;
+            width: 400px;
+            height: 300px;
+            margin: 10px;
+            padding: 20px;
+            border-radius: 25px;
+        }
+
+        .list {
+            margin: 20px;
+            color: #CBD5E1;
+        }
+
+        .contact {
+            padding: 10px;
+            /* border: 1px solid black; */
+        }
+
+        .contact h2 {
+            color: #F8FAFC;
+            font-size: 30px;
+        }
+
+        .contact p {
+            margin: 20px;
+            color: #CBD5E1;
+            width: 600px;
+            font-size: 20px;
+        }
+
+        .contact2 {
+            display: flex;
+            flex-direction: row;
+        }
+
+        .cont a {
+            border: 1px solid #3B82F6;
+            border-radius: 30%;
+            padding: 15px 10px;
+            /* margin: 10px; */
+            font-size: 20px;
+            color: #93C5FD;
+            text-decoration: none;
+        }
+
+        .cont :hover {
+            color: #38BDF8;
+        }
+
+        form {
+            padding: 20px;
+            background: transparent;
+            border-radius: 10px;
+            margin-left: 200px;
+            width: 380px;
+            font-size: 18px;
+            border: 1px solid #3B82F6;
+        }
+
+        form input {
+            padding: 10px;
+            border-radius: 10px;
+            border: 1px solid #3B82F6;
+            outline: none;
+            background: transparent;
+            color: #94A3B8;
+            width: 300px;
+            font-size: 15px;
+        }
+
+        form textarea {
+            padding: 10px;
+            border-radius: 10px;
+            border: 1px solid #3B82F6;
+            outline: none;
+            background: transparent;
+            color: #94A3B8;
+            width: 300px;
+            font-size: 17px;
+        }
+
+        form label {
+            color: #F8FAFC;
+            margin-left: 20px;
+        }
+
+        .btn {
+            background-color: #2563EB;
+            padding: 15px;
+            border-radius: 20px;
+            border: none;
+            width: 250px;
+            font-size: 16px;
+        }
+
+        /* .resume img {
+            width: 1367px;
+        } */
+
+        .footer {
+            background-color: #0B1739;
+            padding: 20px;
+        }
+
+        .footer h2 {
+            color: #F8FAFC;
+        }
+
+        .footer p {
+            color: #CBD5E1;
+        }
+
+        .footer hr {
+            border: 2px solid #3B82F6;
+            border-radius: 30px;
+        }
+
+        .footer h3 {
+            color: #F8FAFC;
+        }
+
+        .footer a {
+            color: #93C5FD;
+            text-decoration: none;
+            margin: 20px;
+        }
+
+        .links :hover {
+            color: #38BDF8;
+        }
+
+
+        /* .................................. */
+
+
+/* ================================
+   RESPONSIVE DESIGN
+================================ */
+
+/* Tablet */
+@media (max-width: 1024px) {
+
+    .navbar {
+        margin-left: auto;
+        padding: 20px;
+    }
+
+    .kj p {
+        margin-left: 15px;
+        font-size: 22px;
+    }
+
+    .indeximg img {
+        margin-left: 100px;
+    }
+
+    .cards1 {
+        margin-left: 50px;
+        width: auto;
+    }
+
+    .cards2 {
+        margin-left: 30px;
+    }
+
+    .image p {
+        width: auto;
+        margin-left: 30px;
+    }
+
+    form {
+        margin-left: 50px;
+    }
+
+    .whatsapp {
+        left: auto;
+        right: 25px;
+        top: auto;
+        bottom: 25px;
+        z-index: 999;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        overflow-x: hidden;
+    }
+
+    .heading {
+        padding: 15px;
+    }
+
+    .heading h1 {
+        font-size: 25px;
+    }
+
+    /* Navbar */
+    .nav {
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+    }
+
+    .kj {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .kj p {
+        margin: 0;
+        padding: 12px;
+        font-size: 23px;
+    }
+
+    .navbar {
+        margin: 0;
+        padding: 10px 5px;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .navbar a {
+        margin: 5px;
+        font-size: 14px;
+    }
+
+    /* Home */
+    .myimage {
+        flex-direction: column-reverse;
+        align-items: center;
+    }
+
+    .paregraph {
+        margin: 20px 15px;
+    }
+
+    .home p {
+        width: 100%;
+        font-size: 17px;
+        line-height: 1.7;
+    }
+
+    .index {
+        flex-direction: column;
+    }
+
+    .indeximg {
+        text-align: center;
+    }
+
+    .indeximg img {
+        width: 220px;
+        height: 280px;
+        margin: 20px auto;
+    }
+
+    /* About */
+    .image {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .image img {
+        width: 180px;
+        height: 180px;
+        margin: 15px auto;
+    }
+
+    .image p {
+        width: auto;
+        margin: 15px;
+        font-size: 16px;
+        line-height: 1.7;
+    }
+
+    .abtimg {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .abtimg img {
+        width: 100%;
+        height: auto;
+    }
+
+    .img1,
+    .img2,
+    .img3,
+    .img4 {
+        width: 90%;
+        margin: 10px;
+    }
+
+    .abtimg p {
+        font-size: 16px;
+    }
+
+    /* Skills */
+    .cards1,
+    .cards2 {
+        flex-direction: column;
+        margin: 0;
+        width: 100%;
+    }
+
+    .card-1,
+    .card-2,
+    .card-3,
+    .card-4,
+    .card-5 {
+        width: auto;
+        height: auto;
+        min-height: 250px;
+        margin: 12px;
+    }
+
+    .skill img {
+        width: 100%;
+        height: auto;
+        max-width: 350px;
+    }
+
+    /* Contact */
+    .contact p {
+        width: auto;
+        font-size: 17px;
+    }
+
+    .contact2 {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .cont {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+        margin: 15px;
+    }
+
+    .cont a {
+        font-size: 16px;
+        padding: 12px;
+    }
+
+    form {
+        width: 90%;
+        margin: 0 auto;
+    }
+
+    form input,
+    form textarea {
+        width: 100%;
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+    /* WhatsApp */
+    .whatsapp {
+        position: fixed;
+        width: 55px;
+        height: 55px;
+        right: 15px;
+        bottom: 15px;
+        top: auto;
+        left: auto;
+        z-index: 9999;
+    }
+
+    .whatsapp a {
+        position: absolute;
+        font-size: 23px;
+        padding: 8px;
+        margin: 5px;
+    }
+
+    /* Footer */
+    .footer {
+        padding: 20px 12px;
+        text-align: center;
+    }
+
+    .footer a {
+        display: inline-block;
+        margin: 8px;
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+
+    .heading h1 {
+        font-size: 21px;
+    }
+
+    .navbar {
+        gap: 5px;
+    }
+
+    .navbar a {
+        font-size: 12px;
+        margin: 4px;
+    }
+
+    .home h2 {
+        font-size: 23px;
+    }
+
+    .home p {
+        font-size: 15px;
+    }
+
+    .about h2,
+    .skill h2,
+    .contact h2 {
+        font-size: 25px;
+    }
+
+    .card-1,
+    .card-2,
+    .card-3,
+    .card-4,
+    .card-5 {
+        padding: 15px;
+    }
+
+    form {
+        width: 95%;
+        padding: 15px;
+    }
+
+    .footer h2 {
+        font-size: 22px;
+    }
+}
+
+    </style>
+</head>
+
+<body class="portfolio">
+    <div class="whatsapp">
+        <a href="https://wa.me/916378358741" target="_blank"><i class="fa-brands fa-square-whatsapp"
+                style="color: #25D366"></i></a>
+    </div>
+    <div class="nav">
+        <div class="kj">
+            <p>KRISH <span>JANGID</span></p>
+            <nav class="navbar">
+                <a href="#Home">Home</a>
+                <a href="#About">About</a>
+                <a href="#Skill">Skills</a>
+                <a href="#Contact">Contact</a>
+                <!-- <a href="#resume">Resume</a> -->
+            </nav>
+        </div>
+    </div>
+    <!-- <div id="Home">
+        <header class="heading">
+            <h1></h1>
+        </header>
+    </div> -->
+
+    <section class="home" id="Home">
+        <br>
+        <div class="myimage">
+            <div class="paregraph">
+                <h4>Hello, I'm Krish Jangid</h4>
+                <br>
+                <h2>Creative Developer & Digital Creator</h2>
+                <div class="short">
+                    <p>HTML || CSS || JAVA SCRIPT</p>
+                    <P> DIGITAL MARKETING || VIDEO EDITING || SEO || SOCIAL MEDIA </P>
+                </div>
+                <br>
+                <br>
+                <div class="index">
+                    <p>Im passionate about building modern websites, creating engaging visual content, and developing
+                        effective
+                        digital strategies. I combine creativity and technology to turn ideas into meaningful digital
+                        experiences.
+                        I'm always learning, exploring new technologies, and improving my skills to create better
+                        solutions.
+                    </p>
+                </div>
+                <br>
+
+            </div>
+            <div>
+                <div class="indeximg">
+                    <img src="../images/bio/krish.png" alt="my image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="About">
+        <br>
+        <br>
+        <br>
+        <center>
+            <h2>About Me</h2>
+        </center>
+        <div class="image">
+            <p>
+                Hi, I'm Krish Jangid, a creative and enthusiastic individual interested in web development, digital
+                marketing, SEO, video editing, and graphic design. I enjoy learning new technologies, building modern
+                websites, and creating engaging digital content. My goal is to improve my skills and use creativity and
+                technology to bring ideas to life. My hobbies include playing cricket, gaming, exploring new
+                technologies. I enjoy discovering creative ideas, learning new skills, and keeping up with the latest
+                digital trends. I am also interested in video editing and graphic design. I aim to create responsive
+                websites, engaging visual content, and effective digital strategies
+                while continuously developing my professional skills.
+            </p>
+            <!-- <img src="../images/bio/krish.png" alt="my image"> -->
+        </div>
+        <div class="abtimg">
+            <div>
+                <div class="img1">
+                    <img src="../images/bio/web dvlp.jpg" alt="web development">
+                    <br>
+                    <br>
+                    <p>Web Development Building modern websites.</p>
+                </div>
+                <div class="img2">
+                    <img src="../images/bio/D M.jpg" alt="digital marketing">
+                    <br>
+                    <br>
+                    <p>Graphic Design Creating visual designs.</p>
+                </div>
+            </div>
+            <div>
+                <div class="img3">
+                    <img src="../images/bio/video editing.jpg" alt="video editing">
+                    <br>
+                    <br>
+                    <p>Video Editing Editing creative videos.</p>
+                </div>
+                <div class="img4">
+                    <img src="../images/bio/grafic design.jpg" alt="grafic design">
+                    <br>
+                    <br>
+                    <p>Digital Marketing Exploring digital growth.</p>
+                </div>
+            </div>
+        </div>
+
+
+    </section>
+
+    <section class="skill" id="Skill">
+        <br>
+        <br>
+        <br>
+        <center>
+            <h2>Skills</h2>
+        </center>
+        <div class="cards1">
+            <div class="card-1">
+                <center>
+                    <h3>Web Development</h3>
+                </center>
+                <br>
+                <p>I work with HTML, CSS, and JavaScript to create modern, responsive, and user-friendly websites
+                    with
+                    clean layouts and interactive elements.</p>
+                <center><img src="../images/bio/web.jxl" alt="web development"></center>
+            </div>
+            <div class="card-2">
+                <center>
+                    <h3>Digital Marketing & SEO</h3>
+                </center>
+                <br>
+                <p>I am interested in digital marketing strategies, on-page SEO, keyword research, website
+                    optimization,
+                    and improving online visibility.</p>
+                <center><img src="../images/bio/digital marketing.jpg" alt="digital marketing"></center>
+            </div>
+        </div>
+        <div class="cards2">
+            <div class="card-3">
+                <center>
+                    <h3>Video Editing & Motion Graphics</h3>
+                </center>
+                <br>
+                <p>I create engaging video content using creative transitions, animations, text effects, and
+                    cinematic
+                    editing techniques for social media.</p>
+                <center><img src="../images/bio/video editing.jpg" alt="video editing"></center>
+            </div>
+            <div class="card-4">
+                <center>
+                    <h3>Graphic & Photo Design</h3>
+                </center>
+                <br>
+                <p>I enjoy designing attractive graphics, editing photos, creating social media visuals, and
+                    maintaining
+                    consistent visual styles.</p>
+                <center><img src="../images/bio/Graphic & Photo Design.jpg" alt="Graphic & Photo Design"></center>
+            </div>
+            <div class="card-5">
+                <center>
+                    <h3>Creative Problem-Solving</h3>
+                </center>
+                <br>
+                <p>I enjoy exploring new tools, learning emerging technologies, and finding creative ways to improve
+                    digital projects.</p>
+                <center><img src="../images/bio/Creative Problem-Solving.png" alt="Creative Problem Solving"></center>
+            </div>
+        </div>
+    </section>
+    <section class="contact" id="Contact">
+        <br>
+        <br>
+        <br>
+        <center>
+            <h2>Contact</h2>
+        </center>
+        <div class="contact2">
+            <p class="cont">
+                Have a project in mind or want to work together? I'd love to hear from you! Whether you need a website,
+                SEO, digital marketing, or creative video editing, feel free to get in touch. I'm always open to new
+                opportunities, collaborations, and exciting projects. Let's connect and turn your ideas into reality.
+                <!-- <a href=""></a> -->
+                <br>
+                <br>
+                <br>
+                <a href="mailto:krrishjangid008@gmail.com"><i class="fa-solid fa-envelope"
+                        style="color: white; padding-left: 5px; padding-right: 25px;">email</i>Email</a>
+                <br>
+                <br>
+                <br>
+                <a href="https://www.instagram.com/krrishjangid7/#"><i class="fa-brands fa-instagram"
+                        style="color: white">instagram</i>Instagram</a>
+                <br>
+                <br>
+                <br>
+                <a href="https://wa.me/916378358741" target="_blank"><i class="fa-brands fa-square-whatsapp"
+                        style="color: white"></i>WhatsApp</a>
+            </p>
+
+            <form action="">
+                <label for="full name"><b>Full Name</b></label><br>
+                <center><input type="text" placeholder="Enter Your Full Name"></center><br>
+                <label for="email"><b>Email</b></label><br>
+                <center><input type="text" placeholder="Enter Your Email"></center><br>
+                <label for="mobile number"><b>Work</b></label><br>
+                <center><input type="text" placeholder="Enter Your Work"></center><br>
+                <label for="address"><b>Your Message</b></label><br>
+                <center><textarea name="Your Message" id="Your Message" rows="4"
+                        placeholder="Enter Your Message"></textarea></center><br>
+                <center><button class="btn">Send Message</button></center>
+            </form>
+        </div>
+
+    </section>
+    <!-- <section class="resume" id="resume">
+        <img src="../images/bio/resume.png" alt="Resume">
+    </section> -->
+
+    <footer class="footer">
+        <h2>Krish Jangid</h2>
+        <br>
+        <p>Creative mind. Digital skills. Modern solutions.</p>
+        <br>
+        <p>Web Development • Digital Marketing • SEO • Video Editing • Graphic Design</p>
+        <br>
+        <hr>
+        <br>
+        <h3>Quick Links</h3>
+        <br>
+        <div class="links">
+            <a href="#Home"><i class="fa-solid fa-house"></i></a>
+            <a href="#About"><i class="fa-solid fa-circle-info"></i></a>
+            <a href="#Skill"><i class="fa-solid fa-file"></i></a>
+            <a href="#Contact"><i class="fa-solid fa-phone"></i></a>
+            <!-- <a href="#resume">Resume</a> -->
+        </div>
+        <br>
+        <br>
+        <hr>
+        <br>
+    </footer>
+</body>
+
+</html>
